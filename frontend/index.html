@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepfake Detection - Detector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="logo">🎬 Deepfake Detector</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#detector">Detector</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Deepfake Detection System</h1>
+                <p>Advanced AI-powered detection to identify manipulated videos</p>
+                <a href="#detector" class="cta-button">Start Detection</a>
+            </div>
+        </section>
+
+        <!-- Detector Section -->
+        <section id="detector" class="detector-section">
+            <h2>Upload & Analyze</h2>
+            
+            <div class="upload-box">
+                <div class="file-input-wrapper">
+                    <input type="file" id="videoInput" accept="video/*" class="file-input">
+                    <label for="videoInput" class="file-label">
+                        <span class="upload-icon">📹</span>
+                        <span class="upload-text">Click to select video or drag & drop</span>
+                    </label>
+                </div>
+                <button class="analyze-btn" onclick="uploadVideo()">Analyze Video</button>
+            </div>
+
+            <!-- Loading State -->
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Analyzing video... This may take a few moments</p>
+            </div>
+
+            <!-- Results Section -->
+            <div id="results" class="results hidden">
+                <h3>Analysis Results</h3>
+                <div class="result-card">
+                    <div class="result-item">
+                        <label>Filename:</label>
+                        <span id="filename" class="result-value">-</span>
+                    </div>
+                    <div class="result-item">
+                        <label>Detection Status:</label>
+                        <span id="status" class="result-value status-badge">-</span>
+                    </div>
+                    <div class="result-item">
+                        <label>Confidence Score:</label>
+                        <span id="confidence" class="result-value confidence-score">-</span>
+                    </div>
+                    <div class="result-item">
+                        <label>Frames Analyzed:</label>
+                        <span id="framesAnalyzed" class="result-value">-</span>
+                    </div>
+                </div>
+                <button class="reset-btn" onclick="resetForm()">Analyze Another Video</button>
+            </div>
+
+            <!-- Error Section -->
+            <div id="error" class="error hidden">
+                <p id="errorMessage"></p>
+                <button class="reset-btn" onclick="clearError()">Try Again</button>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <h2>How It Works</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-Powered Detection</h3>
+                    <p>Uses advanced deep learning models to detect manipulated videos</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Analysis</h3>
+                    <p>Analyzes videos quickly with high accuracy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure Processing</h3>
+                    <p>Your videos are processed securely and not stored</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Detailed Reports</h3>
+                    <p>Get comprehensive analysis with confidence scores</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Contact & Support</h2>
+            <p>For questions or support, reach out to us:</p>
+            <p><strong>Email:</strong> <a href="mailto:support@deepfake-detector.com">support@deepfake-detector.com</a></p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Deepfake Detection Project. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
